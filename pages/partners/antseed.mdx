@@ -1,0 +1,13 @@
+# AntSeed
+
+[AntSeed](https://antseed.com) is a peer-to-peer AI inference network. Providers offer differentiated AI services — TEE-secured endpoints, fine-tuned models, managed agents — and buyers route requests to the best available peer. The network handles discovery, metering, and payments automatically.
+
+In partnership with GenLayer, AntSeed enables validators to source AI inference from a decentralized pool of providers instead of relying on a single centralized API. Validators run `antseed connect` to start a local OpenAI-compatible proxy on `http://localhost:8377/v1`, which routes requests across the AntSeed network. No API key management is required — the proxy handles authentication and provider selection transparently.
+
+## Getting Started
+
+1. Install the AntSeed CLI: `npm install -g @antseed/cli`
+2. Run `antseed connect` to start the local proxy
+3. In GenLayer Studio, select **AntSeed** as your LLM provider — it will connect to `http://localhost:8377/v1` automatically
+
+Documentation: https://antseed.com/docs
